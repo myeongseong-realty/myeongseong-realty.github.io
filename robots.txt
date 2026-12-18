@@ -8,5 +8,5 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-# 사이트맵 주소는 실제 도메인 연결 후 변경해 주세요.
-Sitemap: https://myungsung-realty.example.com/sitemap.xml
+# 사이트맵 주소 (GitHub Pages 게시 주소 기준)
+Sitemap: https://myeongseong-realty.github.io/sitemap.xml
