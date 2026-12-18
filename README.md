@@ -1,6 +1,6 @@
 # 명성공인중개사사무소 홈페이지
 
-게시 주소(예정): <https://myeongseong-realty.github.io/> (GitHub Pages)
+게시 주소: <https://myeongseong-realty.github.io/> (GitHub Pages, `main` 브랜치 루트)
 
 정적 웹사이트입니다. 외부 CDN·스크립트 없이 `index.html` 한 파일로 동작합니다.
 
