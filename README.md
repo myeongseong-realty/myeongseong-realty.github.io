@@ -1,4 +1,6 @@
-# 명성공인중개사사무소 홈페이지 시안
+# 명성공인중개사사무소 홈페이지
+
+게시 주소(예정): <https://myeongseong-realty.github.io/> (GitHub Pages)
 
 정적 웹사이트입니다. 외부 CDN·스크립트 없이 `index.html` 한 파일로 동작합니다.
 
@@ -17,10 +19,11 @@
 
 ## 게시 전에 바꿔야 할 것
 
-1. **도메인 주소 (임시값 `https://myungsung-realty.example.com/`)**
-   - `index.html`의 `<link rel="canonical">`, `og:url`, `og:image`
+1. **도메인 주소 — GitHub Pages 주소로 반영 완료**
+   - `index.html`의 `<link rel="canonical">`, `og:url`, `og:image`, JSON-LD `url`
    - `robots.txt`의 `Sitemap:` 줄
    - `sitemap.xml`의 `<loc>`
+   - 나중에 개인 도메인(예: `myungsung-realty.co.kr`)을 연결하면 이 네 곳을 함께 바꿉니다.
 2. **푸터 표기 항목**
    - 대표자 성명(성동윤), 중개사무소 등록번호(41131-2019-00001)는 `index.html` 푸터 및 JSON-LD에 반영되어 있습니다.
    - 사업자등록번호는 아직 미발급이라 푸터에서 생략했습니다. 발급 후 `.legal` 목록에 항목을 추가하면 됩니다.
